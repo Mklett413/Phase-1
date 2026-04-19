@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact &mdash; Ironjaw</title>
+  <meta name="description" content="Contact Ironjaw. Questions, wholesale, warranty &mdash; we're here." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container bar">
+      <a class="logo" href="index.html">IRON<span class="logo-accent">JAW</span></a>
+      <nav class="nav">
+        <a href="products.html">Shop</a>
+        <a href="guides.html">Guides</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="cart-link" href="#" aria-label="Cart">Cart &middot; 0</a>
+        <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Contact</span>
+      <h1>Talk to a real butcher.</h1>
+      <p>Questions about tools, sizing, warranty, or wholesale orders? We answer every message &mdash; usually within one business day.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container contact-grid">
+      <form class="contact-form" action="mailto:hello@ironjaw.example" method="post" enctype="text/plain">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required />
+
+        <label for="subject">Subject</label>
+        <input id="subject" name="subject" type="text" placeholder="Sizing a grinder, warranty, wholesale&hellip;" />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <button class="btn btn-primary" type="submit">Send Message</button>
+      </form>
+
+      <div>
+        <div class="info-block">
+          <h4>Email</h4>
+          <p>hello@ironjaw.example</p>
+        </div>
+        <div class="info-block">
+          <h4>Phone</h4>
+          <p>(555) 012-3456 &middot; Mon&ndash;Fri, 8a&ndash;5p CT</p>
+        </div>
+        <div class="info-block">
+          <h4>Shop</h4>
+          <p>114 Butcher Row<br />Austin, TX 78701</p>
+        </div>
+        <div class="info-block">
+          <h4>Wholesale</h4>
+          <p>Processing shops, restaurants, schools &mdash; email wholesale@ironjaw.example for a net-30 application.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tight" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2>Answers to the common ones.</h2>
+        </div>
+      </div>
+
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button">How fast do you ship? <span class="plus"></span></button>
+          <div class="faq-a"><div class="inner">Orders placed before 2pm CT ship same day from our Austin warehouse. Most deliveries land in 2&ndash;5 business days.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">What does the warranty cover? <span class="plus"></span></button>
+          <div class="faq-a"><div class="inner">One year against manufacturing defects on every tool, and lifetime on our forged knives. Wear-and-tear isn't covered &mdash; but we'll always tell you what we think.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Can I return a tool if it isn't right? <span class="plus"></span></button>
+          <div class="faq-a"><div class="inner">Yes &mdash; 30 days, unused, in original packaging, and we refund the purchase price. Used tools are case-by-case; email us before shipping.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Do you offer wholesale or shop pricing? <span class="plus"></span></button>
+          <div class="faq-a"><div class="inner">We do. Processing shops, restaurants, and culinary programs qualify for tiered pricing and net-30 terms. Email wholesale@ironjaw.example to apply.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">Do you ship internationally? <span class="plus"></span></button>
+          <div class="faq-a"><div class="inner">We ship to Canada and Mexico today. For EU/UK, email us &mdash; we can often quote a forwarder rate that beats retail.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo" href="index.html">IRON<span class="logo-accent">JAW</span></a>
+        <p style="margin-top:14px; max-width: 34ch;">Meat processing tools engineered for the cut. Shipped from our shop to yours.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="products.html">All Tools</a></li>
+          <li><a href="products.html">Grinders</a></li>
+          <li><a href="products.html">Slicers</a></li>
+          <li><a href="products.html">Knives</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="guides.html">Guides</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="contact.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="newsletter">
+        <h4>Get the newsletter</h4>
+        <p style="font-size:0.9rem; margin:0 0 14px;">One email a month. New tools, guides, and deals.</p>
+        <form action="mailto:hello@ironjaw.example" method="post">
+          <input type="email" placeholder="you@example.com" required />
+          <button class="btn btn-primary" type="submit" style="width:100%;">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <script>document.write(new Date().getFullYear())</script> Ironjaw Tools. All rights reserved.</span>
+      <span>Crafted for butchers &middot; Built for the cut.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
